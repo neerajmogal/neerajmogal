@@ -1,36 +1,42 @@
-# Neeraj Sanjay Mogal
+# Neeraj Mogal
 
-I have an M.Sc. in Commercial Vehicle Technology from RPTU Kaiserslautern-Landau. My work has included actuator modelling and simulation of faults in low-voltage DC systems. I'm interested in automotive electrification, especially how battery supervision and converter control respond to faults.
+I have an M.Sc. in Commercial Vehicle Technology from RPTU Kaiserslautern-Landau. My electrical engineering coursework covered control and electric and hybrid vehicles. I use modelling and simulation to study electrical faults. My current interests are power electronics and software verification for automotive electrification, especially battery management and converter control.
 
-## Featured project · CrossDomain SIL PowerBench
+## Featured engineering project
 
-PowerBench is my independent research prototype for testing how battery management decisions affect a simulated bidirectional DC-DC converter. The Python reference couples a one-RC battery model and state-of-charge estimator with a directional battery supervisor and current PI controller. The frozen-driver example shows a fault diagnostic while about 3 A still flows in the simulation.
+### CrossDomain SIL PowerBench · Battery management and power electronics verification
 
-The v0.9.0 package passed 44 Python tests. The host-compiled C17 supervisor matched the reference across 65 cases and 653 observations. The supervisor is the compiled software-in-the-loop (SIL) boundary. The plant, estimator, controller and driver model run in Python. Earlier MATLAB and Simulink/Simscape studies are documented separately.
+This independent research prototype tests how a battery management system (BMS) and a bidirectional DC-DC converter respond to faults. The Python reference couples a battery equivalent circuit and coulomb-counting state-of-charge estimate to a seven-state directional BMS and a PI current controller. In the frozen-driver scenario, the diagnostic appears while about 3 A still flows in the model. The system detects the fault, but the modeled driver stays enabled and current continues.
 
-The project also compares a battery model with published cell measurements. The independent Samsung UDDS voltage prediction failed its acceptance criteria. The verification applies to simulation and host software execution. ECU timing and physical current interruption require separate evidence. The project used substantial AI assistance for implementation, testing, analysis and documentation.
+The release passed **44 Python tests**. The portable C17 supervisor was the component compiled for host software-in-the-loop (SIL) testing. Its decisions matched the reference across **65 cases and 653 observations**. The rest of the public loop runs in Python. Earlier MATLAB numerical checks and Simulink model-in-the-loop tests are documented separately from the Simscape Electrical studies of PWM and switching behavior.
 
-[Repository](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench) · [v0.9.0 prerelease](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench/releases/tag/v0.9.0) · [Run the Python demo](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench#quick-start)
+Battery characterization used published cell measurements. The independent Samsung UDDS voltage prediction failed its acceptance criteria. Verification covers simulation and host software behavior. ECU timing and physical current interruption require separate evidence. I used AI assistance for implementation, analysis, testing and documentation. [Battery data and references](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench/blob/main/docs/data-and-references.md)
 
-## Research and engineering experience
+[Repository](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench) · [v0.9.0 prerelease](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench/releases/tag/v0.9.0) · [Python quick start](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench#quick-start) · [Verification](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench/blob/main/docs/verification.md)
 
-- **Independent research, 2026.** I extended my master's work on fault detection and isolation in a two-source low-voltage DC microgrid into a co-authored PCIM Europe paper. The study used MATLAB/Simulink simulation and machine-learning classifiers trained on features from DC-link capacitor currents.
-- **Student assistant, RPTU Kaiserslautern-Landau, 2024–2025.** I built virtual product models and programmed component behaviour in Unity with C#. In an earlier role, I processed tribology measurements with MATLAB and LabVIEW.
-- **Engineering intern, ZF Friedrichshafen AG, 2023.** I worked on electromechanical actuators for steer-by-wire concepts. I used ANSYS Maxwell for electromagnetic modelling and MATLAB/Simulink for system-level simulation.
+## Research and publications
 
-N. S. Mogal, E. Asadi Khoshouie, R. Alamian and S. Götz, “Physics-Guided Machine Learning for Fault Protection in Meshed LVDC Microgrids,” PCIM Europe 2026. Poster presentation. DOI: [10.30420/566716491](https://doi.org/10.30420/566716491) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11770901)
+[Physics-Guided Machine Learning for Fault Protection in Meshed LVDC Microgrids](https://doi.org/10.30420/566716491) · PCIM Europe 2026, co-authored paper and poster.
+
+This work grew out of my master's research on fault detection and isolation in a two-source low-voltage DC microgrid. I modelled the network in MATLAB/Simulink and used features from simulated DC-link capacitor currents to train MATLAB classifiers for fault detection, location and severity. [Proceedings record on IEEE Xplore](https://ieeexplore.ieee.org/document/11770901)
+
+## Engineering and research experience
+
+- **Independent research, 2026.** I extended the master's microgrid study into the co-authored PCIM paper with my collaborators.
+- **Student assistant, RPTU Kaiserslautern-Landau, 2024–2025.** I programmed virtual product behavior in Unity with C#. In an earlier role, I processed tribology measurements with MATLAB and LabVIEW.
+- **Engineering intern, ZF Friedrichshafen AG, 2023.** I worked on electromechanical actuator concepts for steer-by-wire and supported measurement and test work. I used ANSYS Maxwell for electromagnetic modelling and MATLAB/Simulink for system-level simulation.
+
+## Engineering tools and technologies
+
+- **Modelling and simulation.** MATLAB and Simulink in research and internship work. ANSYS Maxwell for actuator modelling. Simscape Electrical for the separate PowerBench switching study.
+- **Programming and measurement.** Python and C17 in PowerBench. C# in virtual product development. C/C++ on Arduino in undergraduate work. MATLAB and LabVIEW for academic measurement analysis.
+- **Development and verification.** Git and automated tests in PowerBench, with documented model-in-the-loop and host software-in-the-loop evidence.
 
 ## Education
 
-- **M.Sc. Commercial Vehicle Technology, 2021–2025.** RPTU Kaiserslautern-Landau, Germany. My thesis covered fault detection and isolation in a simulated low-voltage DC microgrid.
-- **B.Tech Mechatronics Engineering, 2016–2020.** Ajeenkya DY Patil University, Pune, India.
-
-## Engineering tools
-
-- **Modelling:** MATLAB, Simulink and ANSYS Maxwell.
-- **Software in PowerBench:** Python for simulation and test harnesses, and C17 for the host-compiled battery supervisor.
-- **Other project work:** C# in Unity, LabVIEW, and C/C++ on Arduino.
+- **M.Sc. Commercial Vehicle Technology, 2021–2025.** RPTU Kaiserslautern-Landau, Germany.
+- **B.Tech Mechatronics Engineering, 2016–2020.** Ajeenkya DY Patil University, India.
 
 ## Professional links
 
-[LinkedIn](https://www.linkedin.com/in/neeraj-mogal-290696207/)
+[LinkedIn](https://www.linkedin.com/in/neeraj-mogal-290696207/) · [PCIM Europe 2026 paper](https://doi.org/10.30420/566716491) · [CrossDomain SIL PowerBench](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench)
