@@ -10,7 +10,7 @@ This independent research prototype tests how a battery management system (BMS) 
 
 The release passed **44 Python tests**. The portable C17 supervisor was the component compiled for host software-in-the-loop (SIL) testing. Its decisions matched the reference across **65 cases and 653 observations**. The rest of the public loop runs in Python. Earlier MATLAB numerical checks and Simulink model-in-the-loop tests are documented separately from the Simscape Electrical studies of PWM and switching behavior.
 
-Battery characterization used published cell measurements. The independent Samsung UDDS voltage prediction failed its acceptance criteria. Verification covers simulation and host software behavior. ECU timing and physical current interruption require separate evidence. I used AI assistance for implementation, analysis, testing and documentation. [Battery data and references](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench/blob/main/docs/data-and-references.md)
+Battery characterization used published cell measurements. The independent Samsung UDDS voltage prediction failed its acceptance criteria. Verification covers simulation and host software behavior. ECU timing and physical current interruption require separate evidence. [Battery data and references](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench/blob/main/docs/data-and-references.md)
 
 [Repository](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench) · [v0.9.0 prerelease](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench/releases/tag/v0.9.0) · [Python quick start](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench#quick-start) · [Verification](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench/blob/main/docs/verification.md)
 
