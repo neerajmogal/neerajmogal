@@ -16,7 +16,7 @@ Battery characterization used published cell measurements. The independent Samsu
 
 ## Research and publications
 
-[Physics-Guided Machine Learning for Fault Protection in Meshed LVDC Microgrids](https://doi.org/10.30420/566716491) · PCIM Europe 2026, co-authored paper and poster.
+[Physics-Guided Machine Learning for Fault Protection in Meshed LVDC Microgrids](https://ieeexplore.ieee.org/document/11770901) · PCIM Europe 2026, co-authored paper and poster.
 
 This work grew out of my master's research on fault detection and isolation in a two-source low-voltage DC microgrid. I modelled the network in MATLAB/Simulink and used features from simulated DC-link capacitor currents to train MATLAB classifiers for fault detection, location and severity. [Proceedings record on IEEE Xplore](https://ieeexplore.ieee.org/document/11770901)
 
@@ -39,4 +39,4 @@ This work grew out of my master's research on fault detection and isolation in a
 
 ## Professional links
 
-[LinkedIn](https://www.linkedin.com/in/neeraj-mogal-290696207/) · [PCIM Europe 2026 paper](https://doi.org/10.30420/566716491) · [CrossDomain SIL PowerBench](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench)
+[LinkedIn](https://www.linkedin.com/in/neeraj-mogal-290696207/) · [PCIM Europe 2026 paper](https://ieeexplore.ieee.org/document/11770901) · [CrossDomain SIL PowerBench](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench)
