@@ -39,4 +39,4 @@ This work grew out of my master's research on fault detection and isolation in a
 
 ## Professional links
 
-[LinkedIn](https://www.linkedin.com/in/neeraj-mogal-290696207/) · [PCIM Europe 2026 paper](https://ieeexplore.ieee.org/document/11770901) · [CrossDomain SIL PowerBench](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench)
+[LinkedIn](https://www.linkedin.com/in/neerajmogal/) · [PCIM Europe 2026 paper](https://ieeexplore.ieee.org/document/11770901) · [CrossDomain SIL PowerBench](https://github.com/neerajmogal/CrossDomain-SIL-PowerBench)
